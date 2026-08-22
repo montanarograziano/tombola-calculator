@@ -1,0 +1,32 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="A privacy-friendly Italian Tombola prize pool calculator." />
+    <link rel="icon" href="data:," />
+    <title>{title} · Graziano Montanaro</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="https://montanarograziano.github.io/">Graziano Montanaro</a>
+      <a href="https://github.com/montanarograziano/tombola-calculator">View source ↗</a>
+    </header>
+    <slot />
+    <footer>
+      <a href="https://montanarograziano.github.io/">Back to portfolio</a>
+      <span>·</span>
+      <a href="https://github.com/montanarograziano/tombola-calculator">Open source on GitHub</a>
+    </footer>
+  </body>
+</html>
