@@ -8,6 +8,8 @@ Enter the total prize pool and, optionally, the price of one `cartella`. The cal
 
 [Open the calculator](https://montanarograziano.github.io/tombola-calculator/)
 
+<img src="docs/readme/calculator.png" width="600" alt="Calculator with a 100 euro prize pool and a 2 euro card, split into Tombola, Cinquina, Quaterna, Terna and Ambo prizes">
+
 ## Development
 
 ```bash
